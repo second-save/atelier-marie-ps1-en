@@ -1,0 +1,14 @@
+# game data and anything derived from it stays local
+Marie no Atelier*/
+extracted/
+build/
+emu/
+ghidra/
+gfx/
+rec/
+tl/in/
+strings.json
+filelist.txt
+gfx_dump.log
+__pycache__/
+.DS_Store
