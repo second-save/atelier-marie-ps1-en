@@ -4,6 +4,8 @@ English patch for the original PlayStation release, *Marie no Atelier: Salburg n
 
 ![demo](docs/demo.gif)
 
+Trailer: https://youtu.be/JEGMvK8p8DU
+
 ## What is translated
 
 - The whole script and all menu/system text (1,907 strings), with a new proportional font and word wrap. Honorifics are dropped.
